@@ -1,6 +1,11 @@
 # Arch Linux on a T2 MacBook
 
-A step-by-step guide, with scripts for nearly every step, for installing **Arch Linux alongside macOS**
+> **This is the scripted companion to the guide at [mrkvch.net/guide](https://mrkvch.net/guide).**
+> The website walks through every step by hand. This repo follows the same steps and adds scripts that
+> run each one, with safety checks built in. Read the guide to understand the process, and use the
+> scripts to do it with less typing and fewer chances to make a mistake. You can switch between them at any step.
+
+Step-by-step instructions, with scripts for nearly every step, for installing **Arch Linux alongside macOS**
 on Intel Macs with the **Apple T2 chip** (most Intel Macs from 2018 to 2020: MacBook Pro, MacBook Air,
 Mac mini, iMac Pro). macOS stays installed and works exactly as before. If you have Boot Camp Windows,
 that stays too.
@@ -8,7 +13,7 @@ that stays too.
 It's written for people who have **never installed Arch before**. Every step says what it does and why,
 and the scripts check for the dangerous mistakes so you can't make them.
 
-> Tested on a 2019 15" MacBook Pro (MacBookPro15,1). Other T2 models use the same process, though
+> Written on a 2019 15" MacBook Pro (MacBookPro15,1). Other T2 models use the same process, though
 > details like the Wi-Fi chip name differ. Run `scripts/macos/01-preflight.sh` to check your Mac.
 
 ---
@@ -146,9 +151,10 @@ any script from the internet, and it's how you learn what Arch is doing.
 
 ## Credits
 
-This guide builds on other people's work:
+- **[mrkvch.net/guide](https://mrkvch.net/guide)**: the companion website guide, by the same author as this repo
 
-- **[mrkvch.net/guide](https://mrkvch.net/guide)**: the dual-boot walkthrough this repo started from
+It also builds on other people's work:
+
 - **[t2linux](https://t2linux.org)**: the T2 kernel patches, [archiso-t2](https://github.com/t2linux/archiso-t2),
   the firmware script, `apple-bcm-firmware-fetcher`, `t2fanrd`, `tiny-dfr`, the `arch-mact2` repo and the
   [wiki](https://wiki.t2linux.org/), without which none of this would work
