@@ -144,7 +144,7 @@ grep -q '^\[arch-mact2\]' /etc/pacman.conf || printf '\n[arch-mact2]\nServer = h
 pacstrap -K /mnt base linux-t2 linux-t2-headers linux-firmware intel-ucode apple-t2-audio-config \
   apple-bcm-firmware-fetcher t2fanrd arch-mact2-mirrorlist grub efibootmgr networkmanager iwd sudo nano
 printf '\n[arch-mact2]\nInclude = /etc/pacman.d/arch-mact2-mirrorlist\nSigLevel = Never\n' >> /mnt/etc/pacman.conf
-genfstab -U /mnt >> /mnt/etc/fstab
+genfstab -U /mnt > /mnt/etc/fstab
 cp -n /usr/lib/firmware/brcm/*4364* /mnt/usr/lib/firmware/brcm/
 mkdir -p /mnt/etc/NetworkManager/conf.d
 printf '[device]\nwifi.backend=iwd\n' > /mnt/etc/NetworkManager/conf.d/wifi_backend.conf
